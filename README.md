@@ -108,7 +108,4 @@ The worker simulator deliberately uses simple lists to keep the implementation r
 - Kosaraju performs two DFS passes, first on the graph and then on the reverse graph.
 - The worker simulation starts a target only after all its dependencies are complete.
 
-## AI use
 
-AI assistance was used while developing and reviewing parts of this implementation.
-The student should review the code, run the tests, and be able to explain each algorithm.
